@@ -4,7 +4,7 @@
 
 I work as an AI/ML Engineer, mainly focused on building practical systems using machine learning and modern AI tools.
 
-I enjoy taking ideas, breaking them down, and turning them into working applications, especially when they involve data, automation, or intelligent decision-making.
+I enjoy taking ideas, breaking them down, and turning them into working applications, especially when they involve data, automation, or intelligent decision making.
 
 
 ## What I’ve been working on
